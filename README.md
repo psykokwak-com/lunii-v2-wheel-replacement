@@ -12,6 +12,17 @@ La molette de sélection de la boîte à histoires Lunii V2 finit parfois par to
 
 > **Réalisé par une IA.** L'intégralité du projet (électronique, programme, pièces 3D, documentation) a été réalisée par **Claude Opus 5.6**, d'Anthropic, à partir de mes demandes. Je me suis chargé des soudures, de l'impression, du montage et des essais.
 
+## Pourquoi la molette tombe en panne
+
+Sur la Lunii V2, la grosse molette est fixée sur un commutateur rotatif qui **ne tient à la carte que par ses soudures**. Chaque fois qu'on la tourne ou qu'on appuie dessus, l'effort passe par ces soudures, qui finissent par lâcher. On ne peut plus choisir correctement une histoire, alors que le reste de la boîte marche encore.
+
+Il y a deux façons de réparer :
+
+| Solution | Avantage | Inconvénient |
+|---|---|---|
+| **Remplacer le commutateur** par un neuf (la référence RM3HAF-10 a été signalée comme compatible, je ne l'ai pas essayée) | Rapide, la Lunii garde sa molette | Les soudures subissent les mêmes efforts : chez moi, elles ont de nouveau lâché |
+| **Installer ce module à 2 boutons** | Le boîtier s'appuie sur la façade, les soudures ne portent plus que des fils | Plus long à réaliser |
+
 ## Comment ça marche
 
 La molette d'origine est un commutateur à 10 positions. Selon la position, elle relie à la masse une partie de 4 lignes, nommées 1, 2, 4 et 8. La Lunii maintient ces lignes à 3,3 V et réagit aux **changements** de position.
